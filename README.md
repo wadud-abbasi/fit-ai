@@ -1,3 +1,6 @@
+DECOMISSIONED!! :( 
+
+
 # Minimalist Telehealth System
 
 A streamlined telehealth system for patient outreach focused on core functionality. This minimalist version removes all web interfaces and consolidates the database structure for simplicity while maintaining essential telephony capabilities.
@@ -16,9 +19,7 @@ A streamlined telehealth system for patient outreach focused on core functionali
   - Twilio for telephony integration
   - OpenAI for conversational AI
 - **Database**: Single PostgreSQL database structure
-- **Security**: 
-  - Data encryption for sensitive information
-  - Comprehensive audit logging
+
 
 ## Setup Instructions
 
